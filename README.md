@@ -16,7 +16,7 @@
 
 | | |
 |:---:|:---|
-| 🥧 | **`Dynamic Mode`** — A dynamic mode has been added to the pie chart section, allowing you to sum the values of multiple elements and add each element's value as a percentage to a single pie chart. |
+| 🥧 | **`Dynamic Mode`** — A dynamic mode has been added to the pie chart section, allowing you to sum the values of multiple elements and see each element's value as a percentage to a single pie chart. |
 
 That's all, have a nice day ✌️🙏
 ---
